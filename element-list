@@ -1,0 +1,15 @@
+aas_core.aas3_1.common
+aas_core.aas3_1.constants
+aas_core.aas3_1.copying
+aas_core.aas3_1.enhancing
+aas_core.aas3_1.generation
+aas_core.aas3_1.jsonization
+aas_core.aas3_1.reporting
+aas_core.aas3_1.stringification
+aas_core.aas3_1.types.enums
+aas_core.aas3_1.types.impl
+aas_core.aas3_1.types.model
+aas_core.aas3_1.verification
+aas_core.aas3_1.visitation
+aas_core.aas3_1.xmlcommon
+aas_core.aas3_1.xmlization
